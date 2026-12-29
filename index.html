@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MediaStudio Publisher — Legal</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0f172a;
+      --card: #1e293b;
+      --border: #334155;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #06b6d4;
+      --accent-2: #8b5cf6;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(circle at top right, rgba(139, 92, 246, 0.14), transparent 45%), var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem 1rem;
+    }
+    main {
+      width: 100%;
+      max-width: 680px;
+      background: rgba(30, 41, 59, 0.9);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 2.5rem 2rem;
+    }
+    h1 {
+      margin: 0 0 0.5rem;
+      font-size: 1.85rem;
+      background: linear-gradient(90deg, var(--accent), var(--accent-2));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    p { color: var(--muted); margin: 0 0 1.75rem; }
+    .links {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1rem;
+    }
+    a.card {
+      display: block;
+      text-decoration: none;
+      color: var(--text);
+      background: rgba(15, 23, 42, 0.65);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.25rem;
+      transition: border-color 0.2s ease, transform 0.2s ease;
+    }
+    a.card:hover {
+      border-color: var(--accent);
+      transform: translateY(-2px);
+    }
+    a.card strong { display: block; font-size: 1.05rem; margin-bottom: 0.25rem; }
+    a.card span { color: var(--muted); font-size: 0.9rem; }
+    footer {
+      margin-top: 2rem;
+      padding-top: 1rem;
+      border-top: 1px solid var(--border);
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>MediaStudio Publisher</h1>
+    <p>Internal automation tool for scheduling and publishing original video content to authorized MediaStudio TikTok channels.</p>
+    <div class="links">
+      <a class="card" href="./terms.html">
+        <strong>Terms of Service</strong>
+        <span>Usage terms, authorized accounts, and platform compliance.</span>
+      </a>
+      <a class="card" href="./privacy.html">
+        <strong>Privacy Policy</strong>
+        <span>OAuth scopes, token storage, data retention, and revocation.</span>
+      </a>
+    </div>
+    <footer>Effective Date: December 30, 2026</footer>
+  </main>
+</body>
+</html>

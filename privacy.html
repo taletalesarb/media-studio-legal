@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — MediaStudio Publisher</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0f172a;
+      --card: #1e293b;
+      --border: #334155;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #06b6d4;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      padding: 2.5rem 1rem;
+    }
+    main {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 2.5rem 2rem;
+    }
+    nav { margin-bottom: 1.5rem; font-size: 0.9rem; }
+    nav a { color: var(--accent); text-decoration: none; margin-right: 1rem; }
+    h1 { margin: 0 0 0.25rem; font-size: 1.85rem; }
+    .meta { color: var(--muted); font-size: 0.92rem; margin-bottom: 2rem; }
+    h2 { margin: 1.75rem 0 0.5rem; font-size: 1.15rem; color: #e2e8f0; }
+    p, li { color: #cbd5e1; }
+    a { color: var(--accent); }
+    code {
+      background: #0f172a;
+      padding: 0.12rem 0.35rem;
+      border-radius: 4px;
+      font-size: 0.9em;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <nav>
+      <a href="./index.html">&larr; Home</a>
+      <a href="./terms.html">Terms of Service</a>
+    </nav>
+    <h1>Privacy Policy — MediaStudio Publisher</h1>
+    <div class="meta">Effective Date: December 30, 2026</div>
+
+    <h2>1. Introduction</h2>
+    <p>This Privacy Policy explains how MediaStudio Publisher ("the App") accesses, uses, stores, and protects information obtained through the TikTok API when an authorized TikTok account is connected.</p>
+
+    <h2>2. Information We Access</h2>
+    <p>The App requests only the minimum OAuth2 scopes necessary to operate automated video scheduling and publishing:</p>
+    <ul>
+      <li><strong><code>user.info.basic</code></strong>: Used solely to verify and distinguish connected channel accounts during setup and publishing.</li>
+      <li><strong><code>video.upload</code> / <code>video.publish</code></strong>: Used solely to transfer video files and publishing metadata initiated by the authorized channel operator.</li>
+    </ul>
+    <p>The App does not collect private messages, payment data, contacts, location data, or browsing history from TikTok accounts.</p>
+
+    <h2>3. How Information Is Used</h2>
+    <p>Information and OAuth tokens obtained from TikTok are used strictly to:</p>
+    <ul>
+      <li>Authenticate publishing requests to the specific TikTok account chosen by the operator.</li>
+      <li>Upload and publish operator-approved video files and captions.</li>
+      <li>Record publishing status receipts (such as upload success or error states) within internal operational logs.</li>
+    </ul>
+
+    <h2>4. Data Storage and Security</h2>
+    <p>OAuth access and refresh tokens are stored solely within the operator's private, self-hosted automation environment (n8n) protected by access controls. Tokens and account data are never exposed in public repositories.</p>
+
+    <h2>5. Data Sharing and Third Parties</h2>
+    <p>We <strong>do not</strong> sell, rent, trade, or share any TikTok user data, metadata, or OAuth tokens with third-party advertisers, data brokers, or external organizations. Data is transmitted directly between the operator's self-hosted automation instance and TikTok's official API endpoints.</p>
+
+    <h2>6. Data Retention and Deletion</h2>
+    <p>OAuth credentials and publishing metadata are retained only for as long as the TikTok account remains actively connected to the App. When an account is disconnected or access is revoked, the corresponding OAuth credentials are deleted from the automation instance.</p>
+
+    <h2>7. Revoking Access</h2>
+    <p>Account owners may revoke the App's permissions at any time inside TikTok under <strong>Settings and privacy &rarr; Security and permissions &rarr; Apps and services permissions</strong> (or the equivalent connected-apps menu in their TikTok version).</p>
+
+    <h2>8. Changes to This Policy</h2>
+    <p>This Privacy Policy may be updated from time to time to reflect changes in internal operations or TikTok developer policies. Revisions will be posted at this URL with an updated effective date.</p>
+
+    <h2>9. Contact</h2>
+    <p>For privacy inquiries or data-deletion requests, please contact the MediaStudio Publisher administrator via the issue tracker on this repository: <a href="https://github.com/taletalesarb/media-studio-legal/issues" target="_blank" rel="noopener noreferrer">github.com/taletalesarb/media-studio-legal/issues</a>.</p>
+  </main>
+</body>
+</html>
